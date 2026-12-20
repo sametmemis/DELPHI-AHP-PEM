@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "DELPHI-AHP-PEM: MATLAB implementation of a hybrid soft decision-making approach"
+authors:
+  - family-names: "Memiş"
+    given-names: "Samet"
+  - family-names: "Yıldız"
+    given-names: "R. Ö."
+repository-code: "https://github.com/sametmemis/DELPHI-AHP-PEM"
+preferred-citation:
+  type: article
+  title: "Green Human Resource Management: A Hybrid Soft Decision-Making Approach"
+  authors:
+    - family-names: "Memiş"
+      given-names: "Samet"
+    - family-names: "Yıldız"
+      given-names: "R. Ö."
+  journal: "Management Decision"
+  year: 2026
+  doi: "10.1108/MD-06-2025-1700"
